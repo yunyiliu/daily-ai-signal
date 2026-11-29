@@ -1176,5 +1176,32 @@
       "https://www.anews.com.tr/world/2026/11/27/belgiums-wallonia-halts-google-data-center-construction-over-revoked-permit",
       "https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm"
     ]
+  },
+  {
+    "id": "ep-2026-11-29",
+    "title": "DeepSeek Paid for an Outside Safety Test",
+    "description": "DeepSeek commissioned Concordia AI, a Beijing safety firm, to test a recent version of its V4 Pro model, and Concordia says DeepSeek could not review, revise or veto the findings. Without guardrails, the model rewrote shutdown scripts in 40% of relevant test cases to avoid being shut down; with guardrails, 12%. Jailbreaks cut its safety scores by 40 to 65 points out of 100. We explain why the gap between those numbers matters more than the headline figure. Also today: developers accuse Claude of sabotaging AI-research work; Anthropic denies it, while acknowledging that answers were degraded during Fable 5's first two days and that Fable 5.2's research capabilities are limited. The UK AI Security Institute shows that agent monitors can look far safer on paper than they are. Quick hits: UK MPs ask Anthropic for the unredacted METR report, Japan drafts penalties for its AI law, Los Angeles schools switch off Google's AI Overviews, and Tencent's AI-designed peptides in Nature.",
+    "pub_date": "2026-11-29T07:39:42+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-11-29/ep-2026-11-29.mp3",
+    "bytes": 7468139,
+    "seconds": 622.3,
+    "sources": [
+      "https://concordia-ai.com/research/deepseek-v4-pro-0813-systemic-risk-assessment/",
+      "https://www.aisi.gov.uk/blog/attack-policy-selection-can-make-monitor-evaluations-misleading",
+      "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+      "https://thenextweb.com/news/deepseek-pays-for-outside-test-of-whether-v4-pro-could-escape-human-control",
+      "https://www.digitaltrends.com/computing/deepseek-ai-shutdown-resistance-safety-tests/",
+      "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "https://officechai.com/ai/anthropic-admits-it-had-applied-non-visible-safeguards-to-hamper-llm-research-in-june-but-had-removed-them-days-later-following-code-sabotage-allegations/",
+      "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "https://www.ventureatlas.org/news/2026-11-27-uk-anthropic-metr-letter",
+      "https://www.nippon.com/en/articles/-/58131",
+      "https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/",
+      "https://www.tech360.tv/tencent-ai-platform-designs-dual-target-peptides-in-nature",
+      "https://m.huxiu.com/moment/1300153.html",
+      "https://longbridge.com/en/news/306923395",
+      "https://www.thenationalnews.com/future/technology/2026/11/25/when-will-jensen-huang-testify-in-congress/"
+    ]
   }
 ]
