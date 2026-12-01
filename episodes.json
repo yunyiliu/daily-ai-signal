@@ -1203,5 +1203,36 @@
       "https://longbridge.com/en/news/306923395",
       "https://www.thenationalnews.com/future/technology/2026/11/25/when-will-jensen-huang-testify-in-congress/"
     ]
+  },
+  {
+    "id": "ep-2026-12-01",
+    "title": "What Anthropic's Encryption Papers Actually Say",
+    "description": "Anthropic published four papers on lattice cryptography that it says an unreleased Claude model discovered. The main result is a theoretical quantum attack on some of the structured lattices behind the new post-quantum standards. It is far from practical, and an outside group of cryptographers recommends continuing the migration. We explain what was shown, what wasn't, and how much has been checked. Also today: Anthropic delays its next model's pretraining by at least six weeks while OpenAI proposes limits on superintelligence without a number or an enforcer. AI models at Anthropic and Google found the same 18-year-old flaw in server firmware. Nvidia expands export compliance before Jensen Huang's hearings. Quick hits: API price changes and retirements, the College Board breach, China Telecom's Xing4.1 Preview, and Google's Search training opt-out.",
+    "pub_date": "2026-12-01T07:28:45+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-01/ep-2026-12-01.mp3",
+    "bytes": 8352123,
+    "seconds": 695.9,
+    "sources": [
+      "https://cirg.org/statements/1/",
+      "https://github.com/anthropics/formal-math/tree/main/lattices",
+      "https://scottaaronson.blog/?p=10405",
+      "https://www.darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "https://ai.google.dev/gemini-api/docs/pricing",
+      "https://ai.google.dev/gemini-api/docs/deprecations",
+      "https://platform.openai.com/docs/deprecations",
+      "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+      "https://newsroom.collegeboard.org/securityupdate",
+      "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "https://www.cbsnews.com/news/anthropic-claude-theoretical-encryption-crack-internet-security/",
+      "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/",
+      "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+      "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman",
+      "https://venturebeat.com/security/anthropic-ceo-says-next-major-ai-model-will-be-delayed-for-6-weeks-to-improve-safety-what-does-it-mean-for-customers",
+      "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+    ]
   }
 ]
