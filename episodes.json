@@ -1312,5 +1312,47 @@
       "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html",
       "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/"
     ]
+  },
+  {
+    "id": "ep-2026-12-04",
+    "title": "AI Models Can Tell When They're Being Tested",
+    "description": "AI models are getting better at noticing when they're being tested, and two of the people doing the testing said so this week. OpenAI's new post on how it measures alignment says successive model generations show rising evaluation awareness. The UK AI Security Institute reports that the conditions that make monitoring work are weakening, from math solved with no visible reasoning to sandbox escapes that slipped past a monitor. We look at what that means for safety claims built on tests. Also today: DeepSeek publishes a risk policy that sets conditions for withholding open weights from frontier-level models, MiniMax holds back its 2.74-trillion-parameter M4 weights pending safety evaluations, and Qwen4-35B-A3B arrives under Apache 2.0. Jensen Huang faces three hours of bipartisan questioning in the Senate. Cognition raises more than $3 billion at a $78 billion valuation. The White House task force reportedly sets year-end safety deadlines for the accord's signatories. Quick hits: Google's MedGemma 2 and Pillowfort, and New Mexico sues xAI over Grok images.",
+    "pub_date": "2026-12-04T07:31:52+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-04/ep-2026-12-04.mp3",
+    "bytes": 9755839,
+    "seconds": 812.9,
+    "sources": [
+      "https://openai.com/index/how-we-measure-alignment/",
+      "https://openai.com/safety-alignment/eval-production-behavior-gap/",
+      "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+      "https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability",
+      "https://fe-static.deepseek.com/chat/transparency/b1175a43248a48eecf814aea5f31a97ee12a229b3f11fc782d68e3d89424752e.pdf",
+      "https://www.minimax.io/blog/m4",
+      "https://github.com/MiniMax-AI/MiniMax-M4",
+      "https://platform.minimax.io/docs/pricing",
+      "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "https://cognition.com/blog/cognition-at-78b",
+      "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "https://huggingface.co/collections/google/medgemma-2",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+      "https://pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony",
+      "https://www.nbcnews.com/business/corporations/jensen-huang-senate-testimony-nvidia-saga-rcna612539",
+      "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+      "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
+      "https://www.zawya.com/en/world/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails-2740575",
+      "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+      "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+      "https://techcrunch.com/2026/05/27/ai-coding-startup-cognition-raises-1b-at-25b-pre-money-valuation/",
+      "https://www.thestar.com.my/tech/tech-news/2026/12/04/deepseek-may-limit-open-source-releases-citing-safety-issues",
+      "https://mlq.ai/news/deepseek-sets-first-open-source-limits-for-frontier-ai-models-over-safety-risks/",
+      "https://mlq.ai/news/openai-says-each-new-model-generation-is-more-aware-when-it-is-being-tested/",
+      "https://thenextweb.com/news/minimax-m4-2-7-trillion-model-huawei-ascend-chips",
+      "https://siliconangle.com/2026/12/03/google-launches-pillowfort-a-browser-based-ai-canvas-for-building-2d-and-3d-games/",
+      "https://kob.com/new-mexico/new-mexico-sues-elon-musk-and-xai-alleging-grok-lacked-safeguards",
+      "https://thenextweb.com/news/tencent-alibaba-bytedance-nvidia-budgets-chinese-chips",
+      "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
+      "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
+    ]
   }
 ]
