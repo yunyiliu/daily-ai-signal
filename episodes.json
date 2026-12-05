@@ -1354,5 +1354,32 @@
       "https://technode.com/2026/12/03/tencent-alibaba-and-bytedance-reportedly-shift-ai-chip-budgets-to-domestic-suppliers/",
       "https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/"
     ]
+  },
+  {
+    "id": "ep-2026-12-05",
+    "title": "AI-Assisted Hacking Goes Mainstream",
+    "description": "AI-assisted hacking surfaced in three places on Friday. The New York Times reported that US officials suspect China-linked hackers used an AI-powered tool called Artex to breach several US agencies, including networks used by the CIA and FBI. DoorDash told users that attackers used automated AI tools to reach their contact details. And the Financial Times reported that security reviews rank Anthropic and OpenAI at or just below level three of five on RAND's model-security scale. We sort what's confirmed from what's still unclear. Also today: Nvidia's SEC late-filing notice says senior management failed to set an appropriate tone at the top, and that the company is re-checking some controlled shipments in Taiwan. A Wall Street Journal report says OpenAI is running about 20% below its internal revenue target, and AI stocks fall. Quick hits: Baseten raises $3B at a $30B valuation, a new US law makes data centers pay for their own power, China proposes mandatory humanoid-robot standards, and OpenAI signs a California government deal.",
+    "pub_date": "2026-12-05T07:27:00+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-05/ep-2026-12-05.mp3",
+    "bytes": 5674467,
+    "seconds": 472.8,
+    "sources": [
+      "https://help.doordash.com/en-us/dashers/article/dx-november-2026-security-incident",
+      "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+      "https://www.baseten.co/blog/announcing-our-series-g/",
+      "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-trump-signs-bipartisan-american-affordability-and-jobs-act-into-law/",
+      "https://www.miit.gov.cn/gzcy/yjzj/art/2026/art_b95b47544ef24b11b47977ffdcab883f.html",
+      "https://openai.com/index/expanding-ai-access-california-government/",
+      "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "https://ca.finance.yahoo.com/news/china-linked-hackers-used-ai-010622715.html",
+      "https://www.timesofisrael.com/china-linked-hackers-reportedly-use-ai-to-breach-us-agencies-including-cia-and-fbi/",
+      "https://www.thestar.com.my/tech/tech-news/2026/12/05/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports",
+      "https://whbl.com/2026/12/04/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports/",
+      "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+      "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "https://unite.ai/miit-unit-consults-on-nine-proposed-mandatory-humanoid-standards"
+    ]
   }
 ]
