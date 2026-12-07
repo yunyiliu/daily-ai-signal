@@ -1409,5 +1409,35 @@
       "https://startupfortune.com/openai-says-its-ai-disproved-the-smooth-4d-poincar-conjecture-and-nobody-has-checked-it/",
       "https://vibemathlab.com/news/deepmind-formal-papers-lean-library-2026-12"
     ]
+  },
+  {
+    "id": "ep-2026-12-07",
+    "title": "The Pipedream Breach: Where AI Agents Keep Their Keys",
+    "description": "Pipedream, an integration platform that many apps and AI agents use to reach other services, has been offline since Friday after a breach. By its own account, an attacker got into its development environment on December 2, then used a bug in its workspace-invitation system to take static API keys and make calls on behalf of some end users. Perplexity switched off its Pipedream-powered connectors and told users to rotate those keys. We walk through the timeline, what isn't known yet, and why connector layers are where agent risk concentrates. Also today: the ARC-AGI-2 grand prize is won for the first time, at 91.25% by an open-source system, while ARC-AGI-3 stays unclaimed. China's Ministry of Public Security reports problems with training data at more than 60% of inspected AI companies. The Nvidia story shifts toward Alice Huang and Taiwan's transshipment cases. Quick hits: YouTube's AI-music payout change, Moore Threads' 20,000-GPU cluster, and Amazon's Chronos-3.",
+    "pub_date": "2026-12-07T07:27:02+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-07/ep-2026-12-07.mp3",
+    "bytes": 6880071,
+    "seconds": 573.3,
+    "sources": [
+      "https://status.pipedream.com/",
+      "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "https://arcprize.org/blog/arc-prize-2026-results-analysis",
+      "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+      "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "https://amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "https://huggingface.co/amazon/chronos-3",
+      "https://www.stepsecurity.io/blog/pipedream-security-incident",
+      "https://www.ithome.com/1/037/692.htm",
+      "https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcerym7623050.shtml",
+      "https://www.zaochenbao.com/news/china/202612/0686832.html",
+      "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+      "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+      "https://www.investing.com/news/stock-market-news/taiwan-working-with-us-to-investigate-transshipment-of-ai-servers-to-china-5069794",
+      "https://www.nbcnews.com/business/corporations/house-releases-transcript-jensen-huangs-closed-door-testimony-nvidia-rcna612897",
+      "https://www.musicbusinessworldwide.com/youtube-is-cutting-fully-ai-generated-tracks-out-of-its-subscription-payouts-and-launching-a-tool-to-detect-ai-clones-of-artists-singing-voices/",
+      "https://finance.sina.com.cn/jjxw/2026-12-06/doc-inkcfapi3867591.shtml",
+      "https://finance.sina.com.cn/tech/roll/2026-12-07/doc-inkchqqr3486575.shtml",
+      "https://mlq.ai/news/pipedream-stays-offline-after-attackers-stole-api-keys-used-by-ai-agents/"
+    ]
   }
 ]
