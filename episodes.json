@@ -1439,5 +1439,35 @@
       "https://finance.sina.com.cn/tech/roll/2026-12-07/doc-inkchqqr3486575.shtml",
       "https://mlq.ai/news/pipedream-stays-offline-after-attackers-stole-api-keys-used-by-ai-agents/"
     ]
+  },
+  {
+    "id": "ep-2026-12-08",
+    "title": "The NSA Weighs Who Gets to Break Codes With AI",
+    "description": "After AI labs said their models had found weaknesses in some internet cryptography, Reuters reports that the US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research: security clearances for people doing sensitive work, limits on commercial users finding weaknesses in algorithms, and a first look for the NSA at significant findings. According to Reuters' sources, Google, OpenAI and Anthropic have already paused such research at the agency's request. These are proposals, not rules, and the NSA hasn't commented. We go through what was reported, what wasn't, and why the user-facing limit is the one to watch. Also today: OpenAI, Microsoft, Nvidia and Notion launch a working group on portable agent context, but leave memories out; Pipedream's recovery from last week's breach runs into additional complexity; and Meta's Muse agent opens in the EU. Quick hits: Cohere's open Transcribe 2 models, DatologyAI's $100M round, Viktor's $2B valuation, and WPP Media's forecast for generative-search ads.",
+    "pub_date": "2026-12-08T07:25:47+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-08/ep-2026-12-08.mp3",
+    "bytes": 6868472,
+    "seconds": 572.3,
+    "sources": [
+      "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+      "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "https://www.anthropic.com/news/joint-statement-cryptography",
+      "https://www.rte.ie/news/2026/1207/1601906-ai-cryptography-restrictions/",
+      "https://interoperable-context.org",
+      "https://status.pipedream.com/",
+      "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+      "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+      "https://cohere.com/blog/transcribe-2",
+      "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "https://www.datologyai.com/blog/announcing-our-series-b-to-enable-every-enterprise-to-build-frontier-level-ai-from-its-own-data",
+      "https://www.wppmedia.com/is/news/report-this-year-next-year-end-of-year-2026",
+      "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/",
+      "https://thenextweb.com/news/meta-muse-ai-agent-eu-launch",
+      "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "https://siliconangle.com/2026/12/07/datologyai-raises-100m-at-1b-valuation-to-help-enterprises-train-their-own-ai-models",
+      "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation",
+      "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
+    ]
   }
 ]
