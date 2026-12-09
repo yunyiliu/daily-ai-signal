@@ -1469,5 +1469,37 @@
       "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation",
       "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request"
     ]
+  },
+  {
+    "id": "ep-2026-12-09",
+    "title": "Microsoft Wants a Law That Can Halt an AI Model",
+    "description": "Microsoft president Brad Smith is asking Congress to pass an AI safety law in the first half of 2027, including explicit legal authority for the government to halt and delay the release of a model deemed too dangerous, mandatory government evaluations for frontier models, and Know Your Customer rules for cloud providers. In the same two days, Senator Elissa Slotkin called for a moratorium on advanced AI projects and Massachusetts Governor Maura Healey said she'd like to see a pause. We explain why a halt power and a pause lead to very different laws. Also today: the Justice Department says defendants in the Megaspeed chip case staged dummy servers to fool inspections; Anthropic's usage policy now bans developing new code-breaking methods; Google's Nano Banana 3 edits images in layers; and the EU names AWS and Azure as its first cloud gatekeepers. Quick hits: a breach at South Korea's national AI data center, Pipedream's new restore date, and email addresses for ChatGPT's dots.",
+    "pub_date": "2026-12-09T07:32:54+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-09/ep-2026-12-09.mp3",
+    "bytes": 7342438,
+    "seconds": 611.8,
+    "sources": [
+      "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+      "https://www.anthropic.com/legal/aup",
+      "https://www.anthropic.com/news/joint-statement-cryptography",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "https://deepmind.google/models/nano-banana/nano-banana-3/",
+      "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+      "https://status.pipedream.com/",
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "https://help.openai.com/articles/20001732",
+      "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "https://www.michiganpublic.org/politics-government/2026-12-07/elissa-slotkin-ai-moratorium",
+      "https://www.nbcboston.com/news/local/it-scares-the-hell-out-of-me-gov-healey-calls-for-a-pause-on-ai/4061110/",
+      "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "https://www.france24.com/en/live-news/20261208-anthropic-prohibits-use-of-claude-to-break-encryption",
+      "https://www.koreaherald.com/article/10963741",
+      "https://digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds",
+      "https://en.sedaily.com/business/2026/12/07/nhn-clouds-gwangju-data-center-hacked-no-data-leak-confirmed",
+      "https://en.nocutnews.co.kr/news/6617920",
+      "https://cybersecuritynews.com/nvidia-gpu-flaw-korea-data-center/",
+      "https://www.macrumors.com/2026/12/08/chatgpt-dots-email-addresses/"
+    ]
   }
 ]
