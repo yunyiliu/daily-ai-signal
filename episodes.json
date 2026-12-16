@@ -1624,5 +1624,47 @@
       "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
       "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work"
     ]
+  },
+  {
+    "id": "ep-2026-12-16",
+    "title": "OpenAI Asks for a Regulator. Trump Says Only If China Does.",
+    "description": "On Tuesday, OpenAI proposed a new US federal agency for the most powerful AI systems, with the power to set capability limits, require safety checkpoints and inspect AI development, alongside an international body. Sam Altman and Greg Brockman pitched it on Capitol Hill. The same day at the G20, President Trump rejected any global regime to restrict superintelligence, but said the US would do guardrails if China does, ahead of a private dinner with Xi Jinping. We look at what OpenAI's proposal leaves undefined and why the two answers don't fit together. Also: Anthropic, OpenAI and Meta expose a Russian operation that used AI as the back office for recruiting foreign men into the army; OpenAI's math repository claims a proof of Beal's conjecture, with a Lean check that passed but no outside review seen yet; and Anthropic's numbers on running 43,000 internal agents. Quick hits: the UK CMA's interim order on Meta and WhatsApp, OpenAI's adaptive NGINX exploit (patch now), Google's Lyria 4, $200M rounds for Goodfire and Irregular, and the EU vote on AI-made abuse material.",
+    "pub_date": "2026-12-16T12:44:58+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-16/ep-2026-12-16.mp3",
+    "bytes": 8196642,
+    "seconds": 683.0,
+    "sources": [
+      "https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control",
+      "https://openai.com/index/building-standards-next-phase-ai/",
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "https://transparency.meta.com/recent-updates/reporting-deceptive-recruitment-network-across-tech-platforms",
+      "https://github.com/openai/math/blob/main/history.md",
+      "https://github.com/openai/math",
+      "https://github.com/openai/math/blob/main/lean/docs/385.md",
+      "https://math.mit.edu/~drew/beal/",
+      "https://www.anthropic.com/institute/scaling-agents",
+      "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp",
+      "https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk",
+      "https://openai.com/index/dynamic-weird-machine-programming/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "https://www.goodfire.com/blog/our-series-c",
+      "https://www.europarl.europa.eu/news/en/press-room/20261210IPR49331/european-parliament-approves-new-law-to-combat-child-sexual-abuse",
+      "https://www.nextgov.com/artificial-intelligence/2026/12/openai-proposes-new-federal-agency-ai-oversight/417797/",
+      "https://www.semafor.com/article/12/15/2026/trump-rejects-calls-for-global-ai-regulatory-body",
+      "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-xi-china-ai-russia-ukraine-congress-live-updates-rcna614621",
+      "https://www.yahoo.com/news/politics/articles/openai-pitches-congress-federal-international-204425668.html",
+      "https://www.pbs.org/newshour/politics/watch-trump-says-hell-discuss-ai-guardrails-with-xi-after-g20",
+      "https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860",
+      "https://gizmodo.com/trump-rejects-global-ai-overregulation-but-joint-ai-guardrails-with-china-still-on-table-2000853115",
+      "https://www.washingtontimes.com/news/2026/dec/15/trump-xi-meet-private-dinner-discuss-trade-ai/",
+      "https://www.investing.com/news/stock-market-news/russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine-ai-companies-say-5088020",
+      "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation",
+      "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+      "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
+      "https://www.semafor.com/article/12/15/2026/goodfire-raises-200-million-in-bid-to-finally-understand-ai",
+      "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/"
+    ]
   }
 ]
