@@ -1586,5 +1586,43 @@
       "https://thenextweb.com/news/openai-first-mainland-china-subsidiary",
       "https://www.zawya.com/en/capital-markets/technology-telecom/deepseek-weighs-250bln-ipo-valuation-filing-by-early-february-people-say-2907800"
     ]
+  },
+  {
+    "id": "ep-2026-12-14",
+    "title": "OpenAI's Riemann Claim Passed Every Machine Check. That's Not the End.",
+    "description": "On Saturday, OpenAI posted twelve new math manuscripts, led by a claimed proof of the extended Riemann hypothesis for Dedekind zeta functions, a result that would include the classical Riemann hypothesis as a special case. It comes with a formal Lean proof, and two outside mathematicians, Michael Rubinstein and Andrew Sutherland, report that every machine check passed. Both stress what that doesn't show: whether the formal statement says what the paper claims. Mathematicians quoted by Scientific American and The Decoder are skeptical about the methods, and bugs have been reported in some of the other manuscripts. We also cover the AI-assisted attacks on US state unemployment systems, as Maryland's governor becomes the first to declare a state of emergency over them and Australia's prime minister presses Anthropic, OpenAI and Google CEOs in Miami during the G20; and Bloomberg's report that Goldman Sachs is weighing a cut of at least ten percent to junior banker hiring. Quick hits: WhatsApp's cutoff of rival AI assistants, Tracebit's video-game decoys for AI hackers, Samsung and Rebellions, and Axios on soft nationalization.",
+    "pub_date": "2026-12-16T10:39:19+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-14/ep-2026-12-14.mp3",
+    "bytes": 6594187,
+    "seconds": 549.4,
+    "sources": [
+      "https://github.com/openai/math/blob/main/history.md",
+      "https://github.com/openai/math",
+      "https://mrubinst.github.io/openai-erh-lean-check/",
+      "https://www.math.uwaterloo.ca/~mrubinst/openai_erh/",
+      "https://math.mit.edu/~drew/erh",
+      "https://math.mit.edu/~drew/abc/",
+      "https://www.pm.gov.au/media/press-conference-miami-usa",
+      "https://www.pm.gov.au/media/remarks-miami-usa",
+      "https://www.pm.gov.au/media/remarks-miami-usa-1",
+      "https://www.pm.gov.au/media/remarks-miami-usa-0",
+      "https://www.tracebit.com/blog/agents-play-games",
+      "https://agentic.tracebit.com/agents-play-games/",
+      "https://www.scientificamerican.com/article/math-war-erupts-as-openai-undercuts-anthropic-proof-claims/",
+      "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "https://www.opb.org/article/2026/12/11/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+      "https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/",
+      "https://www.semafor.com/article/12/13/2026/cyberattacks-disrupt-public-services-across-us-states",
+      "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-weighs-10-slash-201118655.html",
+      "https://247wallst.com/investing/2026/12/11/meta-is-closing-whatsapp-to-outside-ai-assistants-who-loses-and-what-meta-gains/",
+      "https://www.martincid.com/technology-sv/whatsapp-cuts-off-instinct-ai-agents-except-europe/",
+      "https://toolnavs.com/article/4251-whatsapp-rival-assistants-face-a-cutoff-as-israels-regulator-seeks-a-freeze",
+      "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "https://www.axios.com/2026/12/11/ai-soft-nationalization-security-clearance",
+      "https://ph.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-2750829",
+      "https://en.sedaily.com/business/2026/12/13/samsung-electronics-to-invest-200-million-in-rebellions",
+      "https://techstartups.com/2026/12/11/goldman-sachs-considers-cutting-junior-banker-hiring-by-at-least-10-as-ai-automates-entry-level-work"
+    ]
   }
 ]
