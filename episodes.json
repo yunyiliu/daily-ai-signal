@@ -1562,5 +1562,29 @@
       "https://abcnews.com/International/wireStory/meta-faces-uk-investigation-restrictions-party-ai-agents-138792549",
       "https://www.yahoo.com/news/politics/articles/white-house-weighs-industry-backed-204714348.html"
     ]
+  },
+  {
+    "id": "ep-2026-12-13",
+    "title": "The AI Hacking Wave Is Bigger Than What's Been Disclosed",
+    "description": "Security firm Group-IB recovered the logs of an AI attack agent from the attacker's own server: fifty-four hours inside one financial company, more than two thousand attack templates, fifteen point six million records reached. It counts AI-driven intrusions at fifty-four financial organizations since August, against one in the first half of the year, and one operator who hit ten companies in two weeks for seven hundred to fifteen hundred dollars of compute. CrowdStrike told Axios AI-assisted intrusions are up almost a hundred-fold since July. On Friday the White House answered with NSPM-19: thirty-day inventories and ninety-day risk assessments for internet-facing federal systems, and lighter penalties for companies that report incidents in good faith. We also cover the defense side, as Mozilla finds 146 Firefox bugs with OpenAI's GPT-6 Cyber and a second agent that checks the first for cheating; Huawei's report of more than a million Ascend AI products shipped; and Newsom's order preparing California for an AI emergency shut-off. Quick hits: AlphaFold Kinome, OpenAI's device reveal slipping to 2027 and its first China company, and DeepSeek's reported IPO target.",
+    "pub_date": "2026-12-16T07:53:02+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-13/ep-2026-12-13.mp3",
+    "bytes": 6847156,
+    "seconds": 570.5,
+    "sources": [
+      "https://www.group-ib.com/media-center/press-releases/ai-agent-financial-data-breach/",
+      "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+      "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/",
+      "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "https://www.embl.org/news/science-technology/alphafold-database-to-integrate-kinase-data/",
+      "https://www.yahoo.com/news/us/articles/scoop-hidden-ai-hacking-wave-101005099.html",
+      "https://www.spokesman.com/stories/2026/dec/11/trump-signs-memo-to-boost-use-of-ai-to-protect-fed/",
+      "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+      "https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/",
+      "https://k.sina.com.cn/article_5953190035_162d6789301901dnim.html",
+      "https://thenextweb.com/news/openai-first-mainland-china-subsidiary",
+      "https://www.zawya.com/en/capital-markets/technology-telecom/deepseek-weighs-250bln-ipo-valuation-filing-by-early-february-people-say-2907800"
+    ]
   }
 ]
