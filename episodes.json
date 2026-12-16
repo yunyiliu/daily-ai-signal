@@ -1666,5 +1666,41 @@
       "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
       "https://cryptobriefing.com/openai-ai-model-beals-conjecture-proof/"
     ]
+  },
+  {
+    "id": "ep-2026-12-15",
+    "title": "Google and OpenAI Both Shipped Agents That Act for You. Different Bets.",
+    "description": "On Monday, Google and OpenAI both launched consumer AI agents that take actions, not just answer questions. Google's new Gemini agent is free in the US, Canada, Australia and South Korea: it briefs you each morning, calls businesses, signs in with Google Password Manager and, in the US, checks out with Google Pay, with your approval before messages and purchases. OpenAI's Skydive streams a live video feed of your Mac to the model and operates it by voice or text; OpenAI says it's more than ten times faster than ChatGPT's earlier computer use. We compare the two bets and what neither company has shown yet. Also: Reuters reports Nvidia has halted China shipments of several chips that comply with US export rules; DeepSeek's new MIT-licensed V4.1-Flash-1214 for agent work; and G20 leaders on AI risk in Miami. Quick hits: Apple Intelligence goes live in China with Qwen, Cloudflare's $8.6B+ deal with an unnamed AI company, South Korea's free AI for All, Perplexity at $35B, and Kling 4.5 Preview.",
+    "pub_date": "2026-12-16T14:19:18+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-15/ep-2026-12-15.mp3",
+    "bytes": 7663117,
+    "seconds": 638.5,
+    "sources": [
+      "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "https://openai.com/index/meet-skydive/",
+      "https://api-docs.deepseek.com/news/news261214/",
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "https://api-docs.deepseek.com/",
+      "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+      "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+      "https://www.linkedin.com/feed/update/urn:li:activity:7538273805308391425/",
+      "https://kling.ai/",
+      "https://cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+      "https://finance.yahoo.com/technology/ai/articles/nvidia-halts-china-shipments-ai-055304261.html",
+      "https://www.mprnews.org/story/2026/12/14/the-need-for-ai-guardrails-brings-some-early-consensus-among-world-leaders-at-the-g20-summit",
+      "https://www.washingtontimes.com/news/2026/dec/14/europeans-press-ai-guardrails-trumps-deregulation-focused-g20-meeting/",
+      "https://siliconangle.com/2026/12/14/google-releases-new-gemini-agent-major-gemini-live-upgrade/",
+      "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+      "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/",
+      "https://siliconangle.com/2026/12/14/openai-launches-skydive-a-faster-real-time-way-for-chatgpt-to-operate-a-mac/",
+      "https://www.ithinkdiff.com/apple-intelligence-launches-china-ios-27-3/",
+      "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+      "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch",
+      "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "https://thenextweb.com/news/perplexity-35bn-valuation-nvidia-srinivas",
+      "https://finance.sina.com.cn/tech/roll/2026-12-15/doc-inkeeevx2138630.shtml",
+      "https://tech.ifeng.com/c/8yrjBDkCghU",
+      "https://www.163.com/dy/article/LE6J0PSL0530KP1K.html"
+    ]
   }
 ]
