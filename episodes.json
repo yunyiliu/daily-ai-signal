@@ -1702,5 +1702,45 @@
       "https://tech.ifeng.com/c/8yrjBDkCghU",
       "https://www.163.com/dy/article/LE6J0PSL0530KP1K.html"
     ]
+  },
+  {
+    "id": "ep-2026-12-17",
+    "title": "Four States Sue to Pause Frontier AI Until It's Proven Safe",
+    "description": "Four US states, Rhode Island, Kentucky, New Mexico and New Hampshire, have sued OpenAI, Anthropic, Google, Meta, SpaceX's AI unit and four Chinese labs in federal court. They argue that developing High-Risk AI is an abnormally dangerous activity and ask a judge to require a court-approved, company-funded monitor before such models are trained or released. They also want incident disclosure, whistleblower protection, and at least ten percent of compute spent on safety. We go through what the complaint asks for, the evidence it cites, how the companies responded, and the footnote that decides which models are in scope. Also: Google's Gemini Titanium, a cyber model only for vetted partners; Google's one-billion-dollar FTC settlement over switching Gemini on for children; two conflicting readouts of the Trump–Xi dinner; and Physical Intelligence's $1.5B round and Pi One robot model. Quick hits: Amazon and Microsoft cleared to join the White House AI accord, Anthropic's reported $17B chip-debt talks, Replit buying Cline, ByteDance's Seedance 2.6, and Gemini Live Duplex 1.",
+    "pub_date": "2026-12-17T07:26:24+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-17/ep-2026-12-17.mp3",
+    "bytes": 8053073,
+    "seconds": 671.0,
+    "sources": [
+      "https://www.transparencycoalition.ai/s/1-Filed-Complaint-12162026.pdf",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "https://www.mfa.gov.cn/web/wjdt_674879/gjldrhd_674881/202612/t20261216_12080788.shtml",
+      "https://replit.com/news/replit-acquires-cline",
+      "https://cline.bot/announcement",
+      "https://docs.cline.bot/",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+      "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "https://www.washingtontimes.com/news/2026/dec/16/four-states-seek-court-injunction-halt-high-risk-ai-development/",
+      "https://www.transparencycoalition.ai/news/four-states-sue-tech-companies-to-stop-real-and-imminent-threats-from-frontier-ai-models",
+      "https://9to5google.com/2026/12/16/gemini-titanium/",
+      "https://siliconangle.com/2026/12/16/google-launches-gemini-titanium-cybersecurity-model-and-two-new-gemini-live-voice-models",
+      "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/",
+      "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
+      "https://kesq.com/news/national-world/cnn-world/2026/12/16/little-clarity-on-whether-china-and-us-will-cooperate-on-ai-guardrails-following-trump-and-xis-dinner/",
+      "https://www.nbcnews.com/world/asia/chips-taiwan-china-trump-told-xi-g20-dinner-rcna614870",
+      "https://www.washingtontimes.com/news/2026/dec/16/us-willing-export-chips-china-beijing-says-trump-xi-meeting/",
+      "https://wtaq.com/2026/12/16/physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round-source-says/",
+      "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+      "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "https://www.unite.ai/trump-allows-amazon-and-microsoft-to-join-white-house-ai-accord/",
+      "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone",
+      "https://www.aol.com/articles/anthropic-talks-raise-17b-debt-235005000.html",
+      "https://www.163.com/tech/article/LE970B3O00098IEO.html",
+      "https://tech.ifeng.com/c/8ytySLyfP8F",
+      "https://k.sina.cn/article_5952915705_162d248f906703v17o.html"
+    ]
   }
 ]
