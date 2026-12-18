@@ -1742,5 +1742,43 @@
       "https://tech.ifeng.com/c/8ytySLyfP8F",
       "https://k.sina.cn/article_5952915705_162d248f906703v17o.html"
     ]
+  },
+  {
+    "id": "ep-2026-12-18",
+    "title": "Washington Wants AI Chips That Shut Down in China",
+    "description": "Commerce Secretary Howard Lutnick told the Senate Banking Committee that a rule is coming within weeks to require location software on export-restricted AI chips that shuts them down if they reach China. We go through what he said, what already exists, why the false-positive problem matters, and how it clashes with Beijing's readout of the Trump–Xi dinner. Also: Mistral 5 Nano and Flash, open-weight models pretrained with NVIDIA, and the license catch for big companies; Anthropic's Claude Conjectures, several hundred unconfirmed biology hypotheses with up to $100M in grants to test them; Meta's Muse Video 2 at eight cents a second; and advocacy groups asking a California court to freeze frontier models. Quick hits: TSMC's $22.6B 2nm fab in Texas, House Democrats' AI Bill of Rights, Alibaba's reported 30-billion-yuan model revenue run rate, and a Reuters report on a SpaceX–Broadcom chip that Elon Musk denies.",
+    "pub_date": "2026-12-18T07:24:35+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-18/ep-2026-12-18.mp3",
+    "bytes": 7327391,
+    "seconds": 610.5,
+    "sources": [
+      "https://mistral.ai/news/mistral-5/",
+      "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+      "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "https://www.anthropic.com/conjectures",
+      "https://conjectures.claude.com/",
+      "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+      "https://research.meta.ai/blog/muse-video2-and-image2",
+      "https://dev.meta.ai/docs/muse-video",
+      "https://dev.meta.ai/docs/pricing-rate-limits",
+      "https://www.sec.gov/Archives/edgar/data/0001046179/000104617926000878/a20261217.htm",
+      "https://democraticleader.house.gov/media/press-releases/speaker-designate-jeffries-house-democratic-commission-ai-and-innovation",
+      "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "https://www.investing.com/news/economy-news/lutnick-says-chiptracking-requirement-in-the-works-5093632",
+      "https://wtbx.com/2026/12/17/lutnick-says-chip-tracking-requirement-in-the-works/",
+      "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia",
+      "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants",
+      "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+      "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models/",
+      "https://www.yahoo.com/news/politics/articles/exclusive-advocacy-groups-ask-california-100019266.html",
+      "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "https://tech.ifeng.com/c/8yvlPG6zQYa",
+      "https://finance.yahoo.com/technology/ai/articles/spacex-partners-broadcom-develop-custom-223311851.html",
+      "https://www.sohu.com/a/1116157613_122014422",
+      "https://www.chinaz.com/ainews/32964.shtml",
+      "https://www.unite.ai/public-citizen-advocacy-groups-sue-to-freeze-frontier-ai-development/",
+      "https://aiweekly.co/alerts/nyt-investigation-details-nvidias-yearslong-covert-push-to-weaken-us-chip"
+    ]
   }
 ]
