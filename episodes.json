@@ -1780,5 +1780,37 @@
       "https://www.unite.ai/public-citizen-advocacy-groups-sue-to-freeze-frontier-ai-development/",
       "https://aiweekly.co/alerts/nyt-investigation-details-nvidias-yearslong-covert-push-to-weaken-us-chip"
     ]
+  },
+  {
+    "id": "ep-2026-12-19",
+    "title": "Anthropic's Next Opus Won't Help Build Language Models",
+    "description": "Anthropic says that starting with its next Opus model it will block help with large-language-model research, meaning pretraining data, tokenizers, architectures, optimizers and scaling, for every customer by default, while its internal research models keep full access. We go through what's blocked and what isn't, Anthropic's compute-multiplier argument, the costs it admits, and why the real test is whether other labs follow. Also: Google's Gemini Helium, priced the same as Hydrogen but pitched as cheaper per task and built to run as a parallel subagent; OpenAI's GPT-Live-1.2 bringing live video and screen sharing to ChatGPT voice, and Thinking Machines opening a free US preview of Inkling Interaction; and a follow-up on cyberattacks that have now reportedly hit unemployment systems in close to forty US states. Quick hits: the FTC and DOJ say reverse acquihires must be reported, China's nine-department humanoid-robot standards guide, and OpenAI's first public benefit report with more than 1.2 billion weekly users.",
+    "pub_date": "2026-12-19T07:30:49+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-19/ep-2026-12-19.mp3",
+    "bytes": 7623307,
+    "seconds": 635.2,
+    "sources": [
+      "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "https://aistudio.google.com/docs/pricing",
+      "https://aistudio.google.com/docs/models",
+      "https://openai.com/index/introducing-gpt-live-1-2/",
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "https://developers.openai.com/api/docs/pricing",
+      "https://openai.com/index/meet-skydive/",
+      "https://thinkingmachines.ai/news/inkling-interaction/",
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+      "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
+      "http://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2026/art_776d86618fbe4ee7a7965e5df7793a4c.html",
+      "https://openai.com/index/pbc-impact-report-2026/",
+      "https://www.investing.com/news/stock-market-news/anthropic-expands-claude-safeguards-to-block-pretraining-research-5096077",
+      "https://www.investing.com/news/company-news/anthropic-tightens-claude-safeguards-to-curb-rapid-ai-development-5096199",
+      "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "https://gizmodo.com/hackers-may-be-making-americas-job-market-look-better-than-it-is-2000854260",
+      "https://www.ibtimes.sg/ai-cyberattacks-spread-17-nearly-40-us-states-threatening-unemployment-checks-exposing-97743",
+      "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
+      "http://finance.people.com.cn/n1/2026/1219/c1004-40854190.html"
+    ]
   }
 ]
