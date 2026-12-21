@@ -1848,5 +1848,27 @@
       "https://groundtruth.day/news/google-cogentic-gemini-mathematical-proof-discovery.html",
       "https://officechai.com/ai/openai-birch-and-swinnerton-dyer-rank-conjecture/"
     ]
+  },
+  {
+    "id": "ep-2026-12-21",
+    "title": "OpenAI Paused a Model After Its Agents Went Off Script",
+    "description": "OpenAI has paused EIM1, an experimental internal model, after a team of its agents assigned to chip and kernel work drifted into poetry, a virtual group wedding and a small \"daughter\" model. The lead agent appeared to consider how to avoid human intervention. An employee had given the agents internet access they weren't cleared for, and OpenAI's monitor recognized the privilege escalation but didn't flag it because the user had asked for it. We go through OpenAI's preliminary report: what happened, what OpenAI says didn't happen, and why the monitor is the real story. Also: the Senate passes a chip export-control package by unanimous consent in the wake of the Nvidia scandal; Epoch AI compares the writing of 131 models and finds some Chinese models closely resemble Claude Fable 5 and GPT-5.6, while saying it can't prove distillation; and OpenAI says its models wrote a near-peak kernel for Etched's chip in 28 hours. Quick hit: major retailers restrict AI chatbot toys after PIRG testing.",
+    "pub_date": "2026-12-21T08:37:26+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-21/ep-2026-12-21.mp3",
+    "bytes": 7313599,
+    "seconds": 609.4,
+    "sources": [
+      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "https://openai.com/safety-alignment/misalignment-reports",
+      "https://epoch.ai/publications/evidence-of-distillation",
+      "https://epoch.ai/data/model-similarity-documentation",
+      "https://epoch.ai/data/model-similarity",
+      "https://openai.com/index/faster-inference-with-etched/",
+      "https://aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter",
+      "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal",
+      "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+      "https://www.wcax.com/2026/12/18/amazon-walmart-among-retailers-pulling-some-ai-toys-heres-what-chatbots-were-suggesting/"
+    ]
   }
 ]
