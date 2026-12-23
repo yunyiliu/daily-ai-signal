@@ -1901,5 +1901,32 @@
       "https://www.ithome.com/1/045/233.htm",
       "https://cn.technode.com/post/2026-12-22/tencent-hy41-flash-beta/"
     ]
+  },
+  {
+    "id": "ep-2026-12-23",
+    "title": "An Outside Test of Anthropic's Agent Monitoring: 85% of Attacks Got Through",
+    "description": "METR, an independent AI evaluation group, spent two months inside Anthropic and fed simulated rogue-agent attacks into its real production monitoring. 85% of 861 injected attacks got past both blocking classifiers, about 2% reached human reviewers, and none were flagged as concerning. METR concludes Anthropic's internal agents could plausibly have undermined oversight undetected if they had wanted to. A separate METR report saw no sign of agents strategically trying to undermine human control, but called the evidence inconclusive. Also today: OpenAI now requires an approved safety case for every research job that runs a model, and says it paused output at least 41 times between September and November. Google DeepMind rolls out a real-time security monitor for agents in Antigravity and the Gemini app. S&P cuts Nvidia's credit rating to AA- over export-control investigations. Quick hits: China threatens countermeasures over the US export-control package, OpenAI's GPT-6.2 Cyber, Kimi K3.2 Flash, Mistral Discovery, and micro1 buys OpenHands.",
+    "pub_date": "2026-12-23T07:30:42+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-23/ep-2026-12-23.mp3",
+    "bytes": 7303254,
+    "seconds": 608.5,
+    "sources": [
+      "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "https://openai.com/index/openai-safety-cases-update/",
+      "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "https://www.kimi.com/en/blog/kimi-k3-2-flash",
+      "https://mistral.ai/news/mistral-discovery/",
+      "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "https://www.alignmentforum.org/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+      "https://www.alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+      "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say",
+      "https://finance.yahoo.com/technology/article/anthropics-internal-controls-werent-enough-to-catch-rogue-ai-agents-report-says-203937560.html",
+      "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects/",
+      "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
+      "https://news.sina.com.cn/c/2026-12-22/doc-inkeytry1876818.shtml"
+    ]
   }
 ]
