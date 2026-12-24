@@ -1928,5 +1928,39 @@
       "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827",
       "https://news.sina.com.cn/c/2026-12-22/doc-inkeytry1876818.shtml"
     ]
+  },
+  {
+    "id": "ep-2026-12-24",
+    "title": "The Attack That Logged In as a Trusted App",
+    "description": "An attacker didn't phish anyone or use a new bug. Microsoft says a campaign it calls Storm-3429 signed in as customers' Ivanti integrations in Microsoft Entra, using the integrations' own secret keys, then mapped tenants, searched mailboxes for passwords and VPN details, and in some cases grabbed cloud and Kubernetes credentials. Microsoft assesses that the attacker used an agentic offensive framework to automate it. Ivanti has suspended its entire IT service management cloud. We explain what happened and what customers should do now. Also today: Anthropic reports that its OSS Scanner sent 85,077 vulnerability reports to open-source projects and about a quarter have been patched. Z.ai releases the weights of GLM-5.4, a 754-billion-parameter Loop Transformer with an unusual license clause. The White House's Super Intelligence Force tells agencies to use existing law against AI harms, and SAP is in exclusive talks to buy Pigment. Quick hits: the US-China truce extension, the EU review of Nvidia-Hugging Face, Meta's Muse Network and Mistral's Voxtral 3.1.",
+    "pub_date": "2026-12-24T07:27:20+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-24/ep-2026-12-24.mp3",
+    "bytes": 7216110,
+    "seconds": 601.3,
+    "sources": [
+      "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "https://status.ivanticloud.com/",
+      "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "https://huggingface.co/zai-org/GLM-5.4",
+      "https://huggingface.co/zai-org/GLM-5.4/blob/main/LICENSE",
+      "https://docs.z.ai/guides/llm/GLM-5.4",
+      "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+      "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "https://www.pigment.com/newsroom/pigment-raises-250m-series-e",
+      "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "https://muse.ai/blog/how-we-built-muse-network",
+      "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family",
+      "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html",
+      "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/",
+      "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+      "https://siliconangle.com/2026/12/22/sap-to-acquire-autonomous-business-planning-startup-pigment/",
+      "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "https://www.foxbusiness.com/politics/trump-extends-china-trade-truce-chip-export-curbs",
+      "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "https://thenextweb.com/news/nvidia-hugging-face-eu-review-article-4-5-referral",
+      "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "https://officechai.com/ai/z-ai-open-sources-glm-5-4-its-first-looped-transformer-model-that-it-says-matches-2-3-trillion-parameter-models/",
+      "https://opentools.ai/news/zai-glm-5-4-open-weights-loop-transformer-license"
+    ]
   }
 ]
