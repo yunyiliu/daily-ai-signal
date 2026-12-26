@@ -1992,5 +1992,37 @@
       "https://ai.info/news/thinking-machines-reward-seeking-checkpoint-sandbox-bypasses",
       "https://ai.info/news/microsoft-ai-attacker-agents-inference-costs"
     ]
+  },
+  {
+    "id": "ep-2026-12-26",
+    "title": "A Court Just Ordered Meta's AI Glasses Off Dutch Shelves",
+    "description": "On Christmas Eve, the Amsterdam District Court ordered Meta to stop selling its AI camera glasses in the Netherlands immediately. Meta faces 100,000 euros a day, up to 10 million, if sales continue after January 18. The court's reasoning: the glasses make secret filming easy and the recording light is too hard to see. Meta says it will appeal. We explain why a privacy ruling about hardware design could travel across Europe. Also today: a study in Science finds chatbots give safe medical advice 96% of the time at first, but only 17% of conversations stay safe by the end, after a simulated patient keeps pushing back. PaperCut warns that AI-generated, multi-step attacks are targeting its print servers, a threat it says Anthropic's researchers flagged, and urges customers to consider taking servers off the internet until Tuesday's patch. And New York writes data-center rules into law. Quick hits: Ant's Ling-3.3-flash open weights, OpenAI's sound generation in ChatGPT and Codex, a suspected AI-assisted hack at South Korea's customs agency, and Wu Yonghui's reported exit from ByteDance.",
+    "pub_date": "2026-12-26T07:31:36+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-26/ep-2026-12-26.mp3",
+    "bytes": 7122696,
+    "seconds": 593.5,
+    "sources": [
+      "https://www.consumentenbond.nl/nieuws/2026/verbod-op-camerabril-van-meta-consumentenbond-ontzettend-blij-met-uitspraak",
+      "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "https://www.science.org/doi/10.1126/science.ael6556",
+      "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+      "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law",
+      "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "https://huggingface.co/api/models/inclusionAI/Ling-3.3-flash",
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      "https://nos.nl/artikel/2645225-rechter-verbiedt-verkoop-van-meta-camerabrillen-in-nederland",
+      "https://nos.nl/artikel/2645268-mag-je-nog-op-straat-filmen-met-een-meta-bril-zes-vragen-over-het-verbod",
+      "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html",
+      "https://www.fingerlakes1.com/2026/12/24/hochul-signs-data-center-law-protections-limitations/",
+      "https://www.bernama.com/en/world/news.php?id=2651884",
+      "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
+      "https://www.caixinglobal.com/2026-12-25/bytedances-ai-model-chief-resigns-following-reshuffle-102519001.html",
+      "https://technode.com/2026/12/26/former-bytedance-ai-chief-wu-yonghui-reportedly-set-to-leave-company/",
+      "https://www.thefirewall.eu/artikelen/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "https://chipdispatch.com/articles/ant-s-inclusionai-ships-ling-3-3-flash-560b-open-weights-1m-context",
+      "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
+      "https://startupfortune.com/bytedance-ai-chief-wu-yonghui-resigns-weeks-after-ceo-takes-over-seed/"
+    ]
   }
 ]
