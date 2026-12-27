@@ -2024,5 +2024,31 @@
       "https://community.openai.com/t/sound-generation-in-chatgpt-and-codex/1447015",
       "https://startupfortune.com/bytedance-ai-chief-wu-yonghui-resigns-weeks-after-ceo-takes-over-seed/"
     ]
+  },
+  {
+    "id": "ep-2026-12-27",
+    "title": "Hospitals on Paper, Banks Offline: AI Attacks Get Real",
+    "description": "A Florida hospital system said it was defending against \"an AI-enabled hacking tool\" called ARTEX, with staff back on pen and paper (it now says the attack is contained), while at least 34 banks in Bangladesh have limited online banking after attacks the central bank's first assessment says used AI. We separate what's confirmed from what isn't. India's IT ministry has published a consultation paper asking whether the country needs an AI law, and setting out safeguards for AI agents that make payments or give consent: verifiable identity, revocable permissions, action logs, human sign-off, and liability traceable to whoever gave the agent authority. The Financial Times reports that Amazon is in slow talks to let OpenAI and Meta shopping agents into its store, and Amazon's Instinct deal shows the template it may insist on. An Anthropic-hosted guest post describes a 77-million-line Lean math library and claims audit tools found errors in about 1% of sampled statements in other AI math libraries, not yet confirmed by humans. Plus: an Anthropic researcher calls Opus 5.6 \"too paranoid,\" North Korea's FaceStealer scheme, and SSI's trademark filings.",
+    "pub_date": "2026-12-27T07:32:11+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-27/ep-2026-12-27.mp3",
+    "bytes": 6853112,
+    "seconds": 571.0,
+    "sources": [
+      "https://innovateindia.mygov.in/ai-consultation/",
+      "https://static.mygov.in/innovateindia/2026/12/24/mygov-10000000002087968705.pdf",
+      "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+      "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "https://github.com/formal-math-library/quantum-topology",
+      "https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+      "https://thenextweb.com/news/bangladesh-banks-cyberattacks-online-services-bank-of-india",
+      "https://en.prothomalo.com/bangladesh/ux3s1e8pl0",
+      "https://www.thedailystar.net/news/technology/news/cyber-threats-put-banks-alert-4365536",
+      "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191",
+      "https://stockanalysis.com/news/amazon-talks-meta-openai-ai-shopping-agents/",
+      "https://ecomdaily.com/news/amazon-in-talks-to-let-openai-and-meta-shopping-agents-into-its-store-with-customer-data-and-commissions-still-unsettled-ft-reports/",
+      "https://www.techmeme.com/261225/p14",
+      "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+      "https://www.calcalistech.com/ctechnews/article/j6x196lwk"
+    ]
   }
 ]
