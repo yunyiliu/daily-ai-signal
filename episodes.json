@@ -2050,5 +2050,43 @@
       "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
       "https://www.calcalistech.com/ctechnews/article/j6x196lwk"
     ]
+  },
+  {
+    "id": "ep-2026-12-28",
+    "title": "Trump Won't Sign the Chip Bill. It Becomes Law Anyway.",
+    "description": "President Trump says he won't sign the Export Controls Modernization Act of 2026, calling it \"misguided\" and damaging to relations with China, but he will let it become law without his signature. NBC and Euronews put that date at January 1. We cover what the law does, as reported (Blackwell chips barred from China, location verification for exported chips, Congress notified of China chip approvals), and why enforcement matters more than the signature. Then AI attack kits get names and victims: Caixin reports AI-tool attacks on more than fifty Chinese payment companies, Singapore's police name ARTEX and other \"agentic offensive frameworks,\" and crypto exchange Paribu details a $13.58 million theft. Google DeepMind bars Gemini from being used to break cryptography, and Mistral confirms an intruder reached some Vibe coding sandboxes. Quick hits: SK hynix starts HBM4E mass production, OpenAI's repo claims the full Birch and Swinnerton-Dyer formula, a hidden device check in Claude Desktop, SoftBank pauses the SB Energy IPO, and China's legged-robot export controls take effect.",
+    "pub_date": "2026-12-28T08:31:24+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-28/ep-2026-12-28.mp3",
+    "bytes": 8070314,
+    "seconds": 672.5,
+    "sources": [
+      "https://truthsocial.com/@realDonaldTrump/posts/117860386332225859",
+      "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+      "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507",
+      "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+      "https://www.paribu.com/22-aralik-2026-on-bulgu-raporu",
+      "https://finance.caixin.com/2026-12-26/102519369.html",
+      "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+      "https://shiftdelete.net/en/paribu-preliminary-report-attack-ai-sql-injection-github-cookie",
+      "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "https://docs.mistral.ai/vibe/code/web/sandbox-environment",
+      "https://fuitesinfos.fr/article/2026-12-24-mistral-ai",
+      "https://maccus.fr/en/mistral-vibe-breach/",
+      "https://frenchbreaches.com/en/blog/cyberattack-at-mistral-ai-the-french-artificial-intelligence-giant-alerts-its-users",
+      "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "https://www.koreaherald.com/article/10980844",
+      "https://github.com/openai/math/blob/main/history.md",
+      "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+      "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+      "https://github.com/LiteLoaderCC/claude-risk-control-report",
+      "https://github.com/B1anYu/claude-telemetry-audit/blob/c0e422cc45d986b1993545eab197e2fb09176716/telemetry/desktop.md",
+      "https://news.sulat.com/2026/12/28/claude-desktop-device-check/",
+      "https://www.communicationstoday.co.in/softbank-pauses-ipo-of-its-500bn-data-centre-builder-bloomberg-reports/",
+      "https://ai.info/news/softbank-sb-energy-ipo-pause-ohio-data-center",
+      "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
+      "https://www.ithome.com/1/034/714.htm"
+    ]
   }
 ]
