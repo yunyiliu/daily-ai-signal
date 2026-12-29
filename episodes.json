@@ -2088,5 +2088,48 @@
       "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_48e7624f8ab54dc9ab1128c998313fee.html",
       "https://www.ithome.com/1/034/714.htm"
     ]
+  },
+  {
+    "id": "ep-2026-12-29",
+    "title": "China Drafts Its AI Law. What Counts as \"Key AI\"?",
+    "description": "China's draft Artificial Intelligence Law has gone to the country's top legislature for a first reading. Xinhua says it has six chapters and 81 articles, with tiered governance, special rules for \"key AI\" and liability for safety failures. We cover what's known, what isn't, and why one undefined term matters most. Then: the Pentagon removes memory maker CXMT from its Chinese military companies list because of a court ruling in another company's case. OpenAI reportedly missed its internal fourth-quarter targets, and its suppliers' shares fell. Ant-backed Robbyant raises six billion yuan for robot foundation models. And Anthropic explains, and removes, a hidden device check in Claude Desktop. Quick hits: state AI laws starting January 1, the Ansible Galaxy breach, Tencent's Hypa robot agent, and an independent check of OpenAI's Birch and Swinnerton-Dyer proof.",
+    "pub_date": "2026-12-29T07:29:49+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-29/ep-2026-12-29.mp3",
+    "bytes": 7528012,
+    "seconds": 627.3,
+    "sources": [
+      "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "https://english.news.cn/20261228/4bca4c36ca1e419ea215b8d95c5b98c7/c.html",
+      "https://public-inspection.federalregister.gov/2026-26493.pdf",
+      "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "https://www.nysenate.gov/legislation/bills/2025/S8828",
+      "https://leg.colorado.gov/bills/sb26-189",
+      "https://lava.security/blog/ansible-galaxy-compromise",
+      "https://mrubinst.github.io/openai-bsd-lean-check/",
+      "https://math.uwaterloo.ca/~mrubinst/openai_bsd/",
+      "https://news.qq.com/rain/a/20261228A07VOY00",
+      "https://ai.info/news/china-draft-ai-law-first-legislative-review",
+      "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "https://www.vlsi.kr/en/cxmt-pentagon-1260h-delisting-en/",
+      "https://www.ibtimes.co.uk/pentagon-remove-cxmt-military-companies-list-1841451",
+      "https://aiweekly.co/alerts/pentagon-pulls-cxmt-from-1260h-list-after-hesai-due-process-ruling",
+      "https://finance.yahoo.com/markets/stocks/articles/nebius-coreweave-fall-4-openai-141209273.html",
+      "https://siliconangle.com/2026/12/28/stalled-growth-and-soaring-costs-reportedly-threaten-openais-1t-ipo-plan/",
+      "https://www.ithome.com/1/048/782.htm",
+      "https://goremy.ai/blog/articles/openai-misses-q4-revenue-targets-ipo",
+      "https://cn.technode.com/post/2026-12-29/ant-robbyant-series-a/",
+      "https://www.stdaily.com/web/gdxw/2026-12/29/content_637785.html",
+      "https://www.163.com/tech/article/LFAEEH7I00098IEO.html",
+      "https://analyticsindiamag.com/ai-news/ant-backed-robbyant-raises-nearly-895-mn-to-build-the-ai-brains-behind-humanoids",
+      "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data/",
+      "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/",
+      "https://www.ailawsbystate.com/new-ai-laws/2027",
+      "https://care.gmu.edu/state-ai-policy-a-50-state-tracker/",
+      "https://www.cfodive.com/news/5-state-ai-laws-watch-2027-technology-regulation-cyber/886535/",
+      "https://siliconangle.com/2026/12/28/hackers-breach-ansible-galaxy-automation-workflow-registry/",
+      "https://www.ithome.com/1/048/787.htm",
+      "https://www.aibase.com/news/43144"
+    ]
   }
 ]
