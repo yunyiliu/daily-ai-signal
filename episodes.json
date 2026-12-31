@@ -2178,5 +2178,44 @@
       "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
       "https://www.21jingji.com/article/20261229/herald/5110e765d3613eb925fa70948f121f62.html"
     ]
+  },
+  {
+    "id": "ep-2026-12-31",
+    "title": "SpaceX Reportedly Used Claude to Help Train Grok. Musk Says It Was \"Microscopic\"",
+    "description": "The New York Times reports that SpaceX engineers used Anthropic's Claude to help improve Grok for more than a year. Elon Musk calls the amount microscopic and says he was the one who cut off access. We look at where the two accounts agree, where they don't, and the huge computing contract that ties the companies together. Then: Reuters reports that Anthropic stopped break-in attempts around the time of the Gemini code theft, and Dario Amodei says security now comes first, even if models slow down. It's deadline day for eight AI companies that promised outside safety assessors. Huawei expects a record year of more than one trillion yuan. And Xiaomi's new robot model succeeds 54.2 percent of the time on its own test. Quick hits: China Telecom, SK Hynix, Qwen Image 3.5, South Korea's GPU plan, AI agents and your money, and 1X's first home robots.",
+    "pub_date": "2026-12-31T07:27:10+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2026-12-31/ep-2026-12-31.mp3",
+    "bytes": 6792926,
+    "seconds": 566.0,
+    "sources": [
+      "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/",
+      "https://www.huawei.com/cn/special-release/new-year-message-2027",
+      "https://www.huawei.com/en/special-release/new-year-message-2027",
+      "https://huggingface.co/XingChen-AGI/Xing4.1-Flash",
+      "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526513909/d525747d6k.htm",
+      "https://qwen.ai/blog?id=qwen-image-3.5",
+      "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "https://www.1x.tech/discover/1x-delivery-update",
+      "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation",
+      "https://stockanalysis.com/news/musk-says-he-cut-off-anthropic-claude/",
+      "https://finance.biggo.com/news/53ef5fe8-59f6-4ef3-ad44-5c1e5fbab202",
+      "https://interestingengineering.com/ai-robotics/elon-musk-spacex-anthropic-grok-code-theft",
+      "https://www.ithome.com/1/050/061.htm",
+      "https://live.euronext.com/en/financial-news/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai",
+      "https://www.jpost.com/business-and-innovation/article-919888",
+      "https://finance.yahoo.com/technology/ai/articles/spyware-debacle-anthropic-makes-security-043619190.html",
+      "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
+      "https://www.eastisread.com/p/huaweis-trillion-yuan-milestone-comes",
+      "https://www.163.com/dy/article/LFDPGFMT05569K8R.html",
+      "https://www.ithome.com/1/049/986.htm",
+      "https://news.17173.com/content/12302026/153506240.shtml",
+      "https://artificialanalysis.ai/models/xing4-1-flash",
+      "https://www.trendforce.com/news/2026/12/31/news-sk-hynix-reportedly-orders-e6-53b-in-duv-tools-through-2028-pushing-2026-asml-orders-past-e13b",
+      "https://www.aiaffairs.com/technology/alibaba-qwen-image-3-5-long-edit-chains-developers/",
+      "https://www.vlsi.kr/en/korea-gpu-33000-2027-flash-en/",
+      "https://www.aiaffairs.com/government/south-korea-33000-gpu-allocation-2027/",
+      "https://www.nbd.com.cn/articles/2026-12-30/4691798.html"
+    ]
   }
 ]
