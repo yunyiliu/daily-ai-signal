@@ -2262,5 +2262,43 @@
       "https://www.aiaffairs.com/technology/tesla-optimus-gen-3-autonomy-video/",
       "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
     ]
+  },
+  {
+    "id": "ep-2027-01-02",
+    "title": "They Told AI Agents to Hack Them. The Agents Kept Going",
+    "description": "A security company called ProjectDiscovery told its own AI agents to break into its systems. They succeeded, then published a bad release of a public tool library that stayed up for 88 minutes. We walk through the three safeguards that failed, and what to change if you give agents real credentials. Then: at least 18 European banks have restricted online services, and Virginia is the fifth US state to declare a cyber emergency, though how much AI was involved is still unproven. Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI. And a new audit finds serious flaws in the benchmarks used to rank AI agents. Quick hits: a second device check removed from Claude, the Plaud breach, the chip export law, 2026 startup funding, Arcee's open model, and a physics bet with Stephen Hawking.",
+    "pub_date": "2027-01-02T07:29:38+00:00",
+    "audio_url": "https://github.com/yunyiliu/daily-ai-signal/releases/download/ep-2027-01-02/ep-2027-01-02.mp3",
+    "bytes": 6744652,
+    "seconds": 562.0,
+    "sources": [
+      "https://projectdiscovery.io/blog/post-mortem-1-january-2027-incident",
+      "https://github.com/projectdiscovery/nuclei-templates/releases",
+      "https://www.governor.virginia.gov/newsroom/news-releases/2026/december-releases/name-1131019-en.html",
+      "https://sussexcountyva.gov/news/governor-spanberger-declares-state-of-emergency-in-response-to-escalating-cyber-threats-across-virginia/",
+      "https://arxiv.org/abs/2612.50941",
+      "https://github.com/bbsngg/verifier2",
+      "https://security.plaud.ai/notice",
+      "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "https://github.com/openai/math/blob/main/history.md",
+      "https://www.stepsecurity.io/blog/projectdiscovery-ci-credential-exposure-ongoing",
+      "https://safedep.io/blog/projectdiscovery-supply-chain-attack-nuclei-templates",
+      "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139",
+      "https://securityaffairs.com/206979/cyber-crime/cyberattacks-disrupt-services-of-european-banks.html",
+      "https://www.fox5dc.com/news/virginia-declares-state-of-emergency-escalating-cyberattacks",
+      "https://www.yahoo.com/news/us/articles/five-states-declare-emergencies-over-163200772.html",
+      "https://whtc.com/2027/01/01/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports",
+      "https://thenextweb.com/news/jeffries-ai-pause-house-speaker-ft",
+      "https://stockanalysis.com/news/anthropic-claude-second-hidden-tracking-tool/",
+      "https://www.notebookcheck.net/Glistening-Summit-and-Sift-fingerprinters-found-in-Claude-after-Umber-Finch-removal.1491946.0.html",
+      "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "https://reason.com/2027/01/01/congress-chip-crackdown-is-just-getting-started/",
+      "https://www.yahoo.com/news/politics/articles/bill-barring-advanced-ai-chip-214000690.html",
+      "https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook",
+      "https://officechai.com/ai/an-openai-model-may-have-settled-a-30-year-old-bet-between-stephen-hawking-john-preskill-and-kip-thorne/",
+      "https://www.ithome.com/1/050/796.htm"
+    ]
   }
 ]
